@@ -1,10 +1,10 @@
 # 琉羽织光 · Glasswing Atelier
 
-**Android 同好交流版　·　5.5.3（84）　·　Android 8.0 及以上**
+**Android 同好交流版　·　5.5.4（85）　·　Android 8.0 及以上**
 
 沿着题板上的线索，推敲哪些格子能连成一区，哪些地方该画上边界。想安静解题，就给自己出一题。朋友在身边，也可以约一场对战。
 
-**[下载 Android 安装包](https://github.com/Risou2333/Glasswing-Atelier/releases/download/v5.5.3/Glasswing-Atelier-5.5.3-84.apk)**　·　[查看发布说明](https://github.com/Risou2333/Glasswing-Atelier/releases/tag/v5.5.3)　·　[音乐盒曲目](MUSIC.md)
+**[下载 Android 安装包](https://github.com/Risou2333/Glasswing-Atelier/releases/latest)**　·　[查看发布说明](https://github.com/Risou2333/Glasswing-Atelier/releases)　·　[音乐盒曲目](MUSIC.md)
 
 > **升级前请先导出存档。** 在旧版「设置 → 存档」中选择「备份全部」，把导出的 JSON 文件保存在应用目录之外。如果没看到按钮，点一下当前存档即可展开。
 
@@ -18,7 +18,7 @@
 
 ## 安装与更新
 
-下载 `Glasswing-Atelier-5.5.3-84.apk`，在 Android 设备上打开并按系统提示安装。仓库仅发布安装包和说明文档，不含应用源码。
+下载 `Glasswing-Atelier-5.5.4-85.apk`，在 Android 设备上打开并按系统提示安装。仓库仅发布安装包和说明文档，不含应用源码。
 
 同好版沿用原有应用标识 `com.glimmith.artisan.community` 和 Android 本地调试证书。若系统提示签名冲突，请保留旧版，先确认备份已经保存。需要恢复时，在「设置 → 存档」中选择「恢复备份 / .sav」，再选取导出的 JSON 文件。
 
