@@ -2,6 +2,10 @@
 
 感谢以下项目与创作者。各项内容遵循各自的许可或公共领域声明，独立于《琉羽织光》的[个人使用许可](LICENSE.md)。
 
+## 谜题
+
+《枫笺隐语》的起始题面改编自 **ash** 的 [paint-by-numbers maple leaf](https://steamcommunity.com/sharedfiles/filedetails/?id=3803535403)（Steam 创意工坊作品 3803535403）。本版重新编排了题面线索，设计了双卷玩法、诗文和后续四章。原题权利归原作者所有，改编内容由《琉羽织光》独立制作。
+
 ## 软件与图标
 
 以下组件使用 [Apache License 2.0](licenses/Apache-2.0.txt)。
